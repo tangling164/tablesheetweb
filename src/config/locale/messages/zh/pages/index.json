@@ -1,0 +1,555 @@
+{
+  "page": {
+    "show_sections": [
+      "hero",
+      "logos",
+      "showcase",
+      "stats",
+      "pricing",
+      "testimonials",
+      "faq",
+      "cta",
+      "subscribe"
+    ],
+    "sections": {
+      "hero": {
+        "id": "hero",
+        "title": "灵感即刻成片，您唯一需要的 AI 视频生成器",
+        "highlight_text": "AI 视频生成",
+        "description": "运用最先进的文生视频 AI，将您的文字灵感化为惊艳大片。<br/>或利用强大的图生视频技术，赋予您的照片灵动的生命力。",
+        "show_hero_input": true,
+        "announcement": {
+          "badge": "NEW",
+          "title": "立即开启您的首次免费创作",
+          "url": "/pricing"
+        },
+        "show_avatars": false,
+        "show_award": false
+      },
+      "logos": {
+        "id": "logos",
+        "title": "全球顶尖视频生成模型",
+        "description": "接入行业领先的 AI 模型，打破创意边界，让构想跃然屏上",
+        "items": [
+          {
+            "title": "Hailuo",
+            "image": {
+              "src": "/imgs/logos/hailuo.svg",
+              "alt": "Hailuo"
+            }
+          },
+          {
+            "title": "Kling",
+            "image": {
+              "src": "/imgs/logos/kling.svg",
+              "alt": "Kling"
+            }
+          },
+          {
+            "title": "Wan",
+            "image": {
+              "src": "/imgs/logos/wan.svg",
+              "alt": "Wan"
+            }
+          },
+          {
+            "title": "Pixverse",
+            "image": {
+              "src": "/imgs/logos/pixverse.svg",
+              "alt": "Pixverse"
+            }
+          },
+          {
+            "title": "Luma",
+            "image": {
+              "src": "/imgs/logos/luma.svg",
+              "alt": "Luma"
+            }
+          },
+          {
+            "title": "Veo 3.1 Fast",
+            "image": {
+              "src": "/imgs/logos/vidu.svg",
+              "alt": "Veo 3.1 Fast"
+            }
+          }
+        ]
+      },
+      "showcase": {
+        "id": "showcase",
+        "title": "认识 JoyFlix AI",
+        "description": "JoyFlix AI 是一款革命性的视频生成平台，能瞬间将文本提示词和静态图像转换为专业级的电影短片。<br />它是创作者、营销专家和故事讲述者的终极创作利器。",
+        "textToVideo": {
+          "title": "AI 文本转视频 (Text to Video)",
+          "description": "轻松将文字脚本转化为扣人心弦的视觉盛宴。<br />输入您的创意描述，AI 将为您构建一个栩栩如生的动态世界。",
+          "buttons": [
+            {
+              "title": "立即体验文本生片",
+              "url": "#hero-input",
+              "target": "_self"
+            }
+          ],
+          "items": [
+            {
+              "prompt": "一只狗狗在奥运会上挑战攀岩墙，极具动感与趣味",
+              "videoSrc": "https://img-template-ai-video.16781678.xyz/uploads/video/dog-olympics.mp4",
+              "url": "#"
+            },
+            {
+              "prompt": "朝阳在摩天大楼间冉冉升起，地面追踪拍摄自行车骑行的特写镜头",
+              "videoSrc": "https://img-template-ai-video.16781678.xyz/uploads/video/sun-rises-bicycle.mp4",
+              "url": "#"
+            },
+            {
+              "prompt": "古老的隐秘海盗船冲破惊涛骇浪，伴随电闪雷鸣的史诗感画面",
+              "videoSrc": "https://img-template-ai-video.16781678.xyz/uploads/video/pirate-ship.mp4",
+              "url": "#"
+            },
+            {
+              "prompt": "一只优雅的雪豹穿过静谧的皑皑雪林，电影级 8K 超清画质",
+              "videoSrc": "https://img-template-ai-video.16781678.xyz/uploads/video/snow-leopard.mp4",
+              "url": "#"
+            }
+          ]
+        },
+        "imageToVideo": {
+          "title": "AI 图片转视频 (Image to Video)",
+          "description": "为您的静态摄影注入电影般的动态效果。<br/>上传一张图片，看 AI 如何将其演绎为一段生动的视频故事。",
+          "items": [
+            {
+              "prompt": "平滑旋转这只运动鞋，保持背景环境完全静止",
+              "originalImage": {
+                "src": "https://img-template-ai-video.16781678.xyz/uploads/video/macpaint.png"
+              },
+              "videoSrc": "https://img-template-ai-video.16781678.xyz/uploads/video/macpaint.mp4"
+            },
+            {
+              "prompt": "夕阳余晖洒在威尼斯的废墟上，饱经风霜的船夫划着贡多拉穿过静谧的水面，光影斑驳，极具意境",
+              "originalImage": {
+                "src": "https://img-template-ai-video.16781678.xyz/uploads/video/gondola.jpg"
+              },
+              "videoSrc": "https://img-template-ai-video.16781678.xyz/uploads/video/gondola.mp4"
+            },
+            {
+              "prompt": "瞬间捕捉画面的变化过程",
+              "originalImage": {
+                "src": "https://img-template-ai-video.16781678.xyz/uploads/video/woman-city-doodle.jpg"
+              },
+              "videoSrc": "https://img-template-ai-video.16781678.xyz/uploads/video/woman-city-doodle.mp4"
+            }
+          ],
+          "buttons": [
+            {
+              "title": "立即体验图片生片",
+              "url": "#hero-input",
+              "target": "_self",
+              "icon": "GoArrowUpRight"
+            }
+          ]
+        }
+      },
+      "stats": {
+        "id": "stats",
+        "title": "深受全球用户青睐",
+        "description": "因为我们坚持卓越的生成品质与极致的用户体验。",
+        "items": [
+          {
+            "title": "活跃创作者",
+            "label": "500,000+",
+            "description": "全球各地的创意人士"
+          },
+          {
+            "title": "已生成视频量",
+            "label": "1,000,000+",
+            "description": "每月产出海量高质量视频"
+          },
+          {
+            "title": "平均生成耗时",
+            "label": "60",
+            "description": "秒内即可预览成片"
+          }
+        ],
+        "label": "核心数据",
+        "icon": "ChartBar"
+      },
+      "testimonials": {
+        "id": "testimonials",
+        "className": "bg-black text-white dark",
+        "title": "500,000+ 创作者的共同选择",
+        "description": "听听社交媒体经理、摄影师和内容创作者们是怎么评价 JoyFlix AI 的。",
+        "label": "用户口碑",
+        "items": [
+          {
+            "title": "Alex G.",
+            "label": "社交媒体经理",
+            "description": "JoyFlix AI 彻底改变了我的工作方式。以前需要通宵达旦剪辑的作品，现在只需要几分钟就能生成。质量始终如一地出色。",
+            "image": {
+              "src": "/imgs/users/1.png"
+            }
+          },
+          {
+            "title": "Jenna R.",
+            "label": "独立创业者",
+            "description": "我一直在寻找一款高效不卡顿的 AI 视频工具。JoyFlix 超出了我的预期，界面友好且生成速度惊人。",
+            "image": {
+              "src": "/imgs/users/2.png"
+            }
+          },
+          {
+            "title": "Carlos S.",
+            "label": "职业摄影师",
+            "description": "图生视频功能简直是魔法！它为我的摄影作品集增添了动态质感。客户们都被最终展示的效果惊艳到了。",
+            "image": {
+              "src": "/imgs/users/3.png"
+            }
+          },
+          {
+            "title": "Maria K.",
+            "label": "影视专业学生",
+            "description": "文本生片功能帮我快速实现了剧本小样的快速原型化。它是创意阶段的最佳拍档。",
+            "image": {
+              "src": "/imgs/users/4.png"
+            }
+          }
+        ]
+      },
+      "pricing": {
+        "id": "pricing",
+        "title": "灵活的订阅计划，释放无限可能",
+        "description": "无论是个体创作还是专业产出，我们都有适合您的方案。所有级别均支持最先进的模型接入。",
+        "items": [
+          {
+            "title": "Lite 基础版",
+            "description": "适合初尝 AI 创作的个人及轻量制作者",
+            "group": "monthly",
+            "feature": [
+              {
+                "title": "積分額度",
+                "list": [
+                  "200 积分 /月 (相当于约 40 个视频)",
+                  "支持按需灵活购买积分包"
+                ]
+              },
+              {
+                "title": "核心功能",
+                "list": [
+                  "跨镜头角色一致性",
+                  "接入全球顶级视频模型",
+                  "支持图文双重生成",
+                  "极速创作模式"
+                ]
+              },
+              {
+                "title": "专属权益",
+                "list": ["创作内容私密化", "生成视频无水印", "支持商业用途"]
+              }
+            ],
+            "price": "$14",
+            "is_featured": false,
+            "tip": "$14 USD 按月计费",
+            "button": {
+              "title": "立即开启创作",
+              "url": "/auth/signin",
+              "icon": "IoFlash"
+            },
+            "product_id": "lite_monthly"
+          },
+          {
+            "title": "Lite 基础版",
+            "description": "适合初尝 AI 创作的个人及轻量制作者",
+            "group": "yearly",
+            "feature": [
+              {
+                "title": "積分額度",
+                "list": [
+                  "200 积分 /月 (相当于约 40 个视频)",
+                  "支持按需灵活购买积分包"
+                ]
+              },
+              {
+                "title": "核心功能",
+                "list": [
+                  "跨镜头角色一致性",
+                  "接入全球顶级视频模型",
+                  "支持图文双重生成",
+                  "极速创作模式"
+                ]
+              },
+              {
+                "title": "专属权益",
+                "list": ["创作内容私密化", "生成视频无水印", "支持商业用途"]
+              }
+            ],
+            "price": "$10",
+            "original_price": "$14",
+            "is_featured": false,
+            "tip": "$120 USD 按年计费",
+            "button": {
+              "title": "立即开启创作",
+              "url": "/auth/signin",
+              "icon": "IoFlash"
+            },
+            "product_id": "lite_yearly"
+          },
+          {
+            "title": "Pro 专业版",
+            "description": "适合追求高质量产出与高效率的职业创作者",
+            "group": "monthly",
+            "feature": [
+              {
+                "title": "積分額度",
+                "list": [
+                  "600 积分 /月 (相当于约 120 个视频)",
+                  "支持按需灵活购买积分包"
+                ]
+              },
+              {
+                "title": "核心功能",
+                "list": [
+                  "跨镜头角色一致性",
+                  "接入全球顶级视频模型",
+                  "支持图文双重生成",
+                  "极速创作模式"
+                ]
+              },
+              {
+                "title": "专属权益",
+                "list": ["创作内容私密化", "生成视频无水印", "支持商业用途"]
+              }
+            ],
+            "price": "$35",
+            "is_featured": false,
+            "tip": "$35 USD 按月计费",
+            "button": {
+              "title": "立即开启创作",
+              "url": "/auth/signin",
+              "icon": "IoFlash"
+            },
+            "product_id": "pro_monthly"
+          },
+          {
+            "title": "Pro 专业版",
+            "description": "适合追求高质量产出与高效率的职业创作者",
+            "label": "最超值",
+            "group": "yearly",
+            "feature": [
+              {
+                "title": "積分額度",
+                "list": [
+                  "600 积分 /月 (相当于约 120 个视频)",
+                  "支持按需灵活购买积分包"
+                ]
+              },
+              {
+                "title": "核心功能",
+                "list": [
+                  "跨镜头角色一致性",
+                  "接入全球顶级视频模型",
+                  "支持图文双重生成",
+                  "极速创作模式"
+                ]
+              },
+              {
+                "title": "专属权益",
+                "list": ["创作内容私密化", "生成视频无水印", "支持商业用途"]
+              }
+            ],
+            "price": "$25",
+            "original_price": "$35",
+            "is_featured": true,
+            "tip": "$300 USD 按年计费",
+            "button": {
+              "title": "立即开启创作",
+              "url": "/auth/signin",
+              "icon": "IoFlash"
+            },
+            "product_id": "pro_yearly"
+          },
+          {
+            "title": "Premium 尊享版",
+            "description": "为需要极致效率与超高产能的专业型玩家定制",
+            "group": "monthly",
+            "feature": [
+              {
+                "title": "積分額度",
+                "list": [
+                  "3000 积分 /月 (相当于约 600 个视频)",
+                  "支持按需灵活购买积分包"
+                ]
+              },
+              {
+                "title": "核心功能",
+                "list": [
+                  "跨镜头角色一致性",
+                  "接入全球顶级视频模型",
+                  "支持图文双重生成",
+                  "极速创作模式"
+                ]
+              },
+              {
+                "title": "专属权益",
+                "list": [
+                  "创作内容私密化",
+                  "生成视频无水印",
+                  "支持商业用途",
+                  "一对一优先技术支持"
+                ]
+              }
+            ],
+            "price": "$159",
+            "is_featured": false,
+            "tip": "$159 USD 按月计费",
+            "button": {
+              "title": "立即开启创作",
+              "url": "/auth/signin",
+              "icon": "IoFlash"
+            },
+            "product_id": "premium_monthly"
+          },
+          {
+            "title": "Premium 尊享版",
+            "description": "为需要极致效率与超高产能的专业型玩家定制",
+            "label": "最超值",
+            "group": "yearly",
+            "feature": [
+              {
+                "title": "積分額度",
+                "list": [
+                  "3000 积分 /月 (相当于约 600 个视频)",
+                  "支持按需灵活购买积分包"
+                ]
+              },
+              {
+                "title": "核心功能",
+                "list": [
+                  "跨镜头角色一致性",
+                  "接入全球顶级视频模型",
+                  "支持图文双重生成",
+                  "极速创作模式"
+                ]
+              },
+              {
+                "title": "专属权益",
+                "list": [
+                  "创作内容私密化",
+                  "生成视频无水印",
+                  "支持商业用途",
+                  "一对一优先技术支持"
+                ]
+              }
+            ],
+            "price": "$119",
+            "original_price": "$159",
+            "is_featured": false,
+            "tip": "$1,428 USD 按年计费",
+            "button": {
+              "title": "立即开启创作",
+              "url": "/auth/signin",
+              "icon": "IoFlash"
+            },
+            "product_id": "premium_yearly"
+          }
+        ]
+      },
+      "faq": {
+        "id": "faq",
+        "className": "bg-black text-white dark",
+        "label": "常见问题",
+        "title": "常见问题解答",
+        "description": "如果还有疑问，欢迎加入我们的 Discord 社区或发邮件咨询。",
+        "items": [
+          {
+            "title": "如何让文生视频达到最佳视觉效果？",
+            "description": "描述越细致，效果越惊艳。建议在提示词中包含详细的主体、场景背景、具体的艺术风格（如‘电影级别’、‘像素艺术’）以及整体色调。细节决定成片的质感。"
+          },
+          {
+            "title": "为什么 JoyFlix 是更好的选择？",
+            "description": "我们专注于生成品质与用户操控的平衡。与其他工具不同，我们提供更深度的风格定制，并即使在基础方案中也提供高清画面输出。"
+          },
+          {
+            "title": "生成的视频可以商用吗？",
+            "description": "当然可以。您通过 JoyFlix AI 创作的所有内容都拥有完全的版权归属，支持在各大平台或商业项目中使用。"
+          },
+          {
+            "title": "生成一个视频通常需要多久？",
+            "description": "得益于卓越的算力优化，大部分视频都能在 60 秒内完成生成。复杂的长视频可能需要 2-3 分钟。"
+          }
+        ]
+      },
+      "cta": {
+        "id": "cta",
+        "title": "即刻，灵感变大片",
+        "description": "加入 500,000+ 创作者行列，今天就开始您的 AI 视频创作之旅。",
+        "buttons": [
+          {
+            "title": "立即免费开始",
+            "url": "#hero",
+            "target": "_self"
+          }
+        ]
+      },
+      "showcases": {
+        "id": "showcases",
+        "title": "精选佳作展示",
+        "description": "探索无限可能——从写实的电影场景到天马行空的梦幻创意。",
+        "groups": [
+          {
+            "name": "text-to-video",
+            "title": "文本生成视频"
+          },
+          {
+            "name": "image-to-video",
+            "title": "图片生成视频"
+          }
+        ],
+        "items": [
+          {
+            "group": "text-to-video",
+            "title": "趣味狗狗攀岩",
+            "description": "展现惊人的动态捕捉与创意表现力。",
+            "image": {
+              "src": "https://img-template-ai-video.16781678.xyz/uploads/video/dog-olympics.jpg",
+              "alt": "趣味狗狗攀岩"
+            },
+            "url": "/video"
+          },
+          {
+            "group": "text-to-video",
+            "title": "都市晨曦晨跑",
+            "description": "细腻的光影渐变与城市细节呈现。",
+            "image": {
+              "src": "https://img-template-ai-video.16781678.xyz/uploads/video/sun-rises-bicycle.jpg",
+              "alt": "都市晨曦晨跑"
+            },
+            "url": "/video"
+          },
+          {
+            "group": "image-to-video",
+            "title": "威尼斯余晖",
+            "description": "将静态图片转化为充满意境的动态影片。",
+            "image": {
+              "src": "https://img-template-ai-video.16781678.xyz/uploads/video/gondola.jpg",
+              "alt": "威尼斯余晖"
+            },
+            "url": "/video"
+          }
+        ]
+      },
+      "subscribe": {
+        "id": "subscribe",
+        "title": "捕捉每一份创意灵感",
+        "description": "订阅我们的动态，第一时间获取最新功能更新与创作指南。",
+        "submit": {
+          "input": {
+            "placeholder": "请输入您的电子邮箱地址"
+          },
+          "button": {
+            "title": "立即订阅"
+          },
+          "action": "/api/subscribe"
+        },
+        "className": "bg-black text-white dark"
+      }
+    }
+  }
+}

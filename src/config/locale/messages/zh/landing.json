@@ -1,0 +1,102 @@
+{
+  "header": {
+    "id": "header",
+    "brand": {
+      "title": "JoyFlix AI",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "Joyflix",
+        "width": 100,
+        "height": 100
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "方案价格",
+          "url": "/pricing",
+          "icon": "RiMoneyDollarCircleLine"
+        }
+      ]
+    },
+    "buttons": [],
+    "user_nav": {
+      "show_name": true,
+      "show_credits": true,
+      "show_sign_out": true,
+      "items": [
+        {
+          "title": "订阅账单",
+          "url": "/settings/billing",
+          "icon": "CreditCard"
+        },
+        {
+          "title": "任务列表",
+          "url": "/activity",
+          "icon": "Activity"
+        }
+      ]
+    },
+    "show_sign": true,
+    "show_theme": false,
+    "show_locale": false
+  },
+  "footer": {
+    "name": "footer",
+    "brand": {
+      "title": "JoyFlix AI",
+      "description": "JoyFlix AI 是您的终极 AI 视频生成助手，能将创意文本和图片转化为令人惊叹的电影级视频。数秒之内，灵感成真。",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "JoyFlix AI"
+      },
+      "url": "/"
+    },
+    "copyright": "© 2026 • JoyFlix AI 版权所有",
+    "nav": {
+      "items": [
+        {
+          "title": "产品",
+          "children": [
+            {
+              "title": "作品展示",
+              "url": "/#showcase",
+              "target": "_self"
+            },
+            {
+              "title": "定价方案",
+              "url": "/pricing",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "social": {
+      "items": [
+        {
+          "title": "X",
+          "icon": "RiTwitterXFill",
+          "url": "https://x.com/li_wujie",
+          "target": "_blank"
+        },
+        {
+          "title": "Github",
+          "icon": "RiGithubFill",
+          "url": "https://github.com/wujieli0207",
+          "target": "_blank"
+        },
+        {
+          "title": "联系邮箱",
+          "icon": "RiMailLine",
+          "url": "mailto:wujieli0207@outlook.com",
+          "target": "_self"
+        }
+      ]
+    },
+    "agreement": {
+      "items": []
+    }
+  }
+}

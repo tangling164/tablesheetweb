@@ -1,0 +1,564 @@
+{
+  "page": {
+    "show_sections": [
+      "hero",
+      "logos",
+      "showcase",
+      "stats",
+      "pricing",
+      "testimonials",
+      "faq",
+      "cta"
+    ],
+    "sections": {
+      "hero": {
+        "id": "hero",
+        "title": "The Only AI Video Generator You'll Ever Need",
+        "highlight_text": "AI Video Generator",
+        "description": "Effortlessly create stunning videos from scratch with our advanced text to video AI.<br/>Or, bring your photos to life with our powerful image to video AI technology.",
+        "show_hero_input": true,
+        "announcement": {
+          "badge": "NEW",
+          "title": "Create Your First Video Free",
+          "url": "/pricing"
+        },
+        "show_avatars": false,
+        "show_award": false
+      },
+      "logos": {
+        "id": "logos",
+        "title": "Video Generation Models",
+        "description": "Cutting-edge video AI models, bringing concepts to reality in video creation",
+        "items": [
+          {
+            "title": "Hailuo",
+            "image": {
+              "src": "/imgs/logos/hailuo.svg",
+              "alt": "Hailuo"
+            }
+          },
+          {
+            "title": "Kling",
+            "image": {
+              "src": "/imgs/logos/kling.svg",
+              "alt": "Kling"
+            }
+          },
+          {
+            "title": "Wan",
+            "image": {
+              "src": "/imgs/logos/wan.svg",
+              "alt": "Wan"
+            }
+          },
+          {
+            "title": "Pixverse",
+            "image": {
+              "src": "/imgs/logos/pixverse.svg",
+              "alt": "Pixverse"
+            }
+          },
+          {
+            "title": "Luma",
+            "image": {
+              "src": "/imgs/logos/luma.svg",
+              "alt": "Luma"
+            }
+          },
+          {
+            "title": "Veo 3.1 Fast",
+            "image": {
+              "src": "/imgs/logos/vidu.svg",
+              "alt": "Veo 3.1 Fast"
+            }
+          }
+        ]
+      },
+      "showcase": {
+        "id": "showcase",
+        "title": "What is JoyFlix AI",
+        "description": "JoyFlix AI is the ultimate AI video generator that transforms text prompts and images into stunning, professional-quality videos. <br />Perfect for content creators, marketers, and storytellers.",
+        "textToVideo": {
+          "title": "Text to Video AI",
+          "description": "Transform written content into captivating videos with ease. <br />Simply input your text prompt, and let the AI generate a fully-realized video that brings your words to life.",
+          "buttons": [
+            {
+              "title": "Try JoyFlix AI Now",
+              "url": "#hero-input",
+              "target": "_self"
+            }
+          ],
+          "items": [
+            {
+              "prompt": "A dog speed climbs up a climbing wall at the olympics",
+              "videoSrc": "https://img-template-ai-video.16781678.xyz/uploads/video/dog-olympics.mp4",
+              "url": "#"
+            },
+            {
+              "prompt": "The sun rises slowly between tall buildings. Ground-level follow shot of bicycle tires",
+              "videoSrc": "https://img-template-ai-video.16781678.xyz/uploads/video/sun-rises-bicycle.mp4",
+              "url": "#"
+            },
+            {
+              "prompt": "Pirate ship sailing into a storm with lightning and high waves",
+              "videoSrc": "https://img-template-ai-video.16781678.xyz/uploads/video/pirate-ship.mp4",
+              "url": "#"
+            },
+            {
+              "prompt": "A snow leopard walking through a snowy forest, cinematic 8k",
+              "videoSrc": "https://img-template-ai-video.16781678.xyz/uploads/video/snow-leopard.mp4",
+              "url": "#"
+            }
+          ]
+        },
+        "imageToVideo": {
+          "title": "Image to Video AI",
+          "description": "Bring your static photos to life with realistic motion and cinematic effects. <br/>Upload an image and watch as AI transforms it into a dynamic video story.",
+          "items": [
+            {
+              "prompt": "Rotate the shoe, keep everything else still",
+              "originalImage": {
+                "src": "https://img-template-ai-video.16781678.xyz/uploads/video/macpaint.png"
+              },
+              "videoSrc": "https://img-template-ai-video.16781678.xyz/uploads/video/macpaint.mp4"
+            },
+            {
+              "prompt": "Golden hour, soft lighting, warm colors, saturated colors, wide shot, left-heavy composition. A weathered gondolier stands in a flat-bottomed boat, propelling it forward with a long wooden pole through the flooded ruins of Venice. The decaying buildings on either side are cloaked in creeping vines and marked by rusted metalwork, their once-proud facades now crumbling into the water. The camera moves slowly forward and tilts left, revealing behind him the majestic remnants of the city bathed in the amber glow of the setting sun. Silhouettes of collapsed archways and broken domes rise against the golden skyline, while the still water reflects the warm hues of the sky and surrounding structures.",
+              "originalImage": {
+                "src": "https://img-template-ai-video.16781678.xyz/uploads/video/gondola.jpg"
+              },
+              "videoSrc": "https://img-template-ai-video.16781678.xyz/uploads/video/gondola.mp4"
+            },
+            {
+              "prompt": "Make the changes happen instantly.",
+              "originalImage": {
+                "src": "https://img-template-ai-video.16781678.xyz/uploads/video/woman-city-doodle.jpg"
+              },
+              "videoSrc": "https://img-template-ai-video.16781678.xyz/uploads/video/woman-city-doodle.mp4"
+            }
+          ],
+          "buttons": [
+            {
+              "title": "Try JoyFlix AI Now",
+              "url": "#hero-input",
+              "target": "_self",
+              "icon": "GoArrowUpRight"
+            }
+          ]
+        }
+      },
+      "stats": {
+        "id": "stats",
+        "title": "People Love JoyFlix AI",
+        "description": "for its exceptional quality and ease of use.",
+        "items": [
+          {
+            "title": "Creators",
+            "label": "500K+",
+            "description": "Trusted by creators worldwide"
+          },
+          {
+            "title": "Videos Generated",
+            "label": "1M+",
+            "description": "High-quality videos created"
+          },
+          {
+            "title": "Seconds to Create",
+            "label": "60",
+            "description": "Average generation time"
+          }
+        ],
+        "label": "Stats",
+        "icon": "ChartBar"
+      },
+      "pricing": {
+        "id": "pricing",
+        "title": "Subscribe to Create Videos Just as You Imagine",
+        "description": "Choose the perfect plan for your video creation needs. All plans include access to our advanced AI video generation technology.",
+        "items": [
+          {
+            "title": "Lite",
+            "description": "For beginners exploring AI video creation and casual content makers",
+            "group": "monthly",
+            "feature": [
+              {
+                "title": "CREDITS",
+                "list": [
+                  "200 Credits /mo (≈ 40 videos)",
+                  "Buy More Credit Packs as Needed"
+                ]
+              },
+              {
+                "title": "FEATURES",
+                "list": [
+                  "Cross-Video Character Consistency",
+                  "Top-Quality Video Models",
+                  "Image & Text-to-Video",
+                  "Fast Generation Mode"
+                ]
+              },
+              {
+                "title": "BENEFITS",
+                "list": ["Private Creation", "No Watermarks", "Full Commercial Use"]
+              }
+            ],
+            "price": "$14",
+            "is_featured": false,
+            "tip": "$14 USD billed monthly",
+            "button": {
+              "title": "Buy JoyFlix AI Now",
+              "url": "/auth/signin",
+              "icon": "IoFlash"
+            },
+            "product_id": "lite_monthly"
+          },
+          {
+            "title": "Lite",
+            "description": "For beginners exploring AI video creation and casual content makers",
+            "group": "yearly",
+            "feature": [
+              {
+                "title": "CREDITS",
+                "list": [
+                  "200 Credits /mo (≈ 40 videos)",
+                  "Buy More Credit Packs as Needed"
+                ]
+              },
+              {
+                "title": "FEATURES",
+                "list": [
+                  "Cross-Video Character Consistency",
+                  "Top-Quality Video Models",
+                  "Image & Text-to-Video",
+                  "Fast Generation Mode"
+                ]
+              },
+              {
+                "title": "BENEFITS",
+                "list": ["Private Creation", "No Watermarks", "Full Commercial Use"]
+              }
+            ],
+            "price": "$10",
+            "original_price": "$14",
+            "is_featured": false,
+            "tip": "$120 USD billed yearly",
+            "button": {
+              "title": "Buy JoyFlix AI Now",
+              "url": "/auth/signin",
+              "icon": "IoFlash"
+            },
+            "product_id": "lite_yearly"
+          },
+          {
+            "title": "Pro",
+            "description": "For creators needing higher quality output and increased production capacity",
+            "group": "monthly",
+            "feature": [
+              {
+                "title": "CREDITS",
+                "list": [
+                  "600 Credits /mo (≈ 120 videos)",
+                  "Buy More Credit Packs as Needed"
+                ]
+              },
+              {
+                "title": "FEATURES",
+                "list": [
+                  "Cross-Video Character Consistency",
+                  "Top-Quality Video Models",
+                  "Image & Text-to-Video",
+                  "Fast Generation Mode"
+                ]
+              },
+              {
+                "title": "BENEFITS",
+                "list": ["Private Creation", "No Watermarks", "Full Commercial Use"]
+              }
+            ],
+            "price": "$35",
+            "is_featured": false,
+            "tip": "$35 USD billed monthly",
+            "button": {
+              "title": "Buy JoyFlix AI Now",
+              "url": "/auth/signin",
+              "icon": "IoFlash"
+            },
+            "product_id": "pro_monthly"
+          },
+          {
+            "title": "Pro",
+            "description": "For creators needing higher quality output and increased production capacity",
+            "label": "Best Value",
+            "group": "yearly",
+            "feature": [
+              {
+                "title": "CREDITS",
+                "list": [
+                  "600 Credits /mo (≈ 120 videos)",
+                  "Buy More Credit Packs as Needed"
+                ]
+              },
+              {
+                "title": "FEATURES",
+                "list": [
+                  "Cross-Video Character Consistency",
+                  "Top-Quality Video Models",
+                  "Image & Text-to-Video",
+                  "Fast Generation Mode"
+                ]
+              },
+              {
+                "title": "BENEFITS",
+                "list": ["Private Creation", "No Watermarks", "Full Commercial Use"]
+              }
+            ],
+            "price": "$25",
+            "original_price": "$35",
+            "is_featured": true,
+            "tip": "$300 USD billed yearly",
+            "button": {
+              "title": "Buy JoyFlix AI Now",
+              "url": "/auth/signin",
+              "icon": "IoFlash"
+            },
+            "product_id": "pro_yearly"
+          },
+          {
+            "title": "Premium",
+            "description": "For high-volume professional users requiring maximum efficiency and value",
+            "group": "monthly",
+            "feature": [
+              {
+                "title": "CREDITS",
+                "list": [
+                  "3000 Credits /mo (≈ 600 videos)",
+                  "Buy More Credit Packs as Needed"
+                ]
+              },
+              {
+                "title": "FEATURES",
+                "list": [
+                  "Cross-Video Character Consistency",
+                  "Top-Quality Video Models",
+                  "Image & Text-to-Video",
+                  "Fast Generation Mode"
+                ]
+              },
+              {
+                "title": "BENEFITS",
+                "list": [
+                  "Private Creation",
+                  "No Watermarks",
+                  "Full Commercial Use",
+                  "Priority Support"
+                ]
+              }
+            ],
+            "price": "$159",
+            "is_featured": false,
+            "tip": "$159 USD billed monthly",
+            "button": {
+              "title": "Buy JoyFlix AI Now",
+              "url": "/auth/signin",
+              "icon": "IoFlash"
+            },
+            "product_id": "premium_monthly"
+          },
+          {
+            "title": "Premium",
+            "description": "For high-volume professional users requiring maximum efficiency and value",
+            "label": "Best Value",
+            "group": "yearly",
+            "feature": [
+              {
+                "title": "CREDITS",
+                "list": [
+                  "3000 Credits /mo (≈ 600 videos)",
+                  "Buy More Credit Packs as Needed"
+                ]
+              },
+              {
+                "title": "FEATURES",
+                "list": [
+                  "Cross-Video Character Consistency",
+                  "Top-Quality Video Models",
+                  "Image & Text-to-Video",
+                  "Fast Generation Mode"
+                ]
+              },
+              {
+                "title": "BENEFITS",
+                "list": [
+                  "Private Creation",
+                  "No Watermarks",
+                  "Full Commercial Use",
+                  "Priority Support"
+                ]
+              }
+            ],
+            "price": "$119",
+            "original_price": "$159",
+            "is_featured": false,
+            "tip": "$1,428 USD billed yearly",
+            "button": {
+              "title": "Buy JoyFlix AI Now",
+              "url": "/auth/signin",
+              "icon": "IoFlash"
+            },
+            "product_id": "premium_yearly"
+          }
+        ]
+      },
+      "testimonials": {
+        "id": "testimonials",
+        "className": "bg-black text-white dark",
+        "title": "Trusted by Over 500,000 Creators",
+        "description": "See what content creators, marketers, and storytellers say about JoyFlix AI.",
+        "label": "Testimonials",
+        "items": [
+          {
+            "title": "Alex G.",
+            "label": "Social Media Manager",
+            "description": "The JoyFlix ai video generator has completely changed my workflow. What used to take a full day of editing now takes about five minutes. The quality is consistently impressive.",
+            "image": {
+              "src": "/imgs/users/1.png"
+            }
+          },
+          {
+            "title": "Jenna R.",
+            "label": "Small Business Owner",
+            "description": "I was looking for a free ai video generator that wasn't limited or clunky. JoyFlix exceeded all my expectations. It's powerful, fast, and incredibly user-friendly.",
+            "image": {
+              "src": "/imgs/users/2.png"
+            }
+          },
+          {
+            "title": "Carlos S.",
+            "label": "Photographer",
+            "description": "I'm blown away by the image to video ai feature. It added such a professional and dynamic feel to my photography portfolio. My clients are absolutely wowed.",
+            "image": {
+              "src": "/imgs/users/3.png"
+            }
+          },
+          {
+            "title": "Maria K.",
+            "label": "Film Student",
+            "description": "The text to video ai is pure magic. I can brainstorm an idea, type it in, and have a visual concept ready for my team almost instantly. A total game-changer for creative direction.",
+            "image": {
+              "src": "/imgs/users/4.png"
+            }
+          },
+          {
+            "title": "David M.",
+            "label": "Content Creator",
+            "description": "As a YouTube creator, JoyFlix AI has revolutionized my content production. I can create engaging video intros and animations that would have cost me thousands in production.",
+            "image": {
+              "src": "/imgs/users/5.png"
+            }
+          },
+          {
+            "title": "Sarah L.",
+            "label": "Marketing Director",
+            "description": "Our team creates dozens of video ads every week using JoyFlix. The prompt to video ai generator understands our brand voice and consistently delivers on-brand content.",
+            "image": {
+              "src": "/imgs/users/6.png"
+            }
+          },
+          {
+            "title": "Michael T.",
+            "label": "E-commerce Manager",
+            "description": "JoyFlix AI transformed our product marketing. Creating engaging product videos from simple images has boosted our conversion rates by 40%. The quality is outstanding.",
+            "image": {
+              "src": "/imgs/users/7.png"
+            }
+          },
+          {
+            "title": "Emma W.",
+            "label": "Creative Director",
+            "description": "The creative possibilities are endless with JoyFlix. Our agency now delivers video concepts to clients in minutes instead of weeks. It's revolutionized our creative process.",
+            "image": {
+              "src": "/imgs/users/8.png"
+            }
+          },
+          {
+            "title": "James H.",
+            "label": "Startup Founder",
+            "description": "As a bootstrapped startup, JoyFlix AI gave us access to professional video creation without the huge costs. Our marketing videos now compete with much larger companies.",
+            "image": {
+              "src": "/imgs/users/9.png"
+            }
+          },
+          {
+            "title": "Lisa M.",
+            "label": "Educator",
+            "description": "I use JoyFlix to create engaging educational content for my students. The text-to-video feature helps me explain complex concepts in visually appealing ways.",
+            "image": {
+              "src": "/imgs/users/10.png"
+            }
+          },
+          {
+            "title": "Robert K.",
+            "label": "Brand Manager",
+            "description": "The consistency and quality of videos generated by JoyFlix AI is remarkable. Our brand campaigns now have a cohesive visual style that resonates with our audience.",
+            "image": {
+              "src": "/imgs/users/11.png"
+            }
+          },
+          {
+            "title": "Nina P.",
+            "label": "Freelance Designer",
+            "description": "JoyFlix AI has become an essential tool in my design workflow. I can quickly prototype video concepts for clients and deliver polished results faster than ever.",
+            "image": {
+              "src": "/imgs/users/12.png"
+            }
+          }
+        ]
+      },
+      "faq": {
+        "id": "faq",
+        "className": "bg-black text-white dark",
+        "label": "FAQ",
+        "title": "Frequently Asked Questions",
+        "description": "Have another question? Contact us on Discord or by email.",
+        "items": [
+          {
+            "title": "How to make ai video from text with the best results?",
+            "description": "For the best output with our text to video ai, be specific in your prompts. Include details about the subject, setting, art style (e.g., 'cinematic', 'anime'), and mood. The more detail you provide, the better our AI can match your vision."
+          },
+          {
+            "title": "What makes you the best ai video generator?",
+            "description": "Our ai video generator stands out due to its focus on visual quality and user control. Unlike other tools, we offer advanced style customizations and render high-definition videos, even in our free tier, ensuring a professional result every time."
+          },
+          {
+            "title": "How do I create video from images with ai free?",
+            "description": "Simply sign up for a free JoyFlix AI account, navigate to the image to video ai tool, upload your picture, and select an animation style. You can generate and download videos up to a certain length completely free of charge."
+          },
+          {
+            "title": "Does the ai video generator from image work with any photo?",
+            "description": "For optimal results, use clear, high-resolution images. Our photo to video maker with ai works best when the subject is well-defined. It supports various formats like JPG, PNG, and HEIC, giving you flexibility in your creative projects."
+          },
+          {
+            "title": "How long does it take to generate a video?",
+            "description": "Most videos are generated within 60 seconds. Complex or longer videos may take up to 2-3 minutes. Our AI processes your request in real-time, and you'll see a progress indicator during generation."
+          },
+          {
+            "title": "Can I use the generated videos commercially?",
+            "description": "Yes! All videos generated with JoyFlix AI can be used for commercial purposes. You retain full rights to your created content, whether it's for marketing, social media, or any business application."
+          }
+        ]
+      },
+      "cta": {
+        "id": "cta",
+        "title": "Create Your First AI Video Today",
+        "description": "Join 500,000+ creators who bring their ideas to life with JoyFlix AI.",
+        "buttons": [
+          {
+            "title": "Start Creating Now",
+            "url": "#hero",
+            "target": "_self"
+          }
+        ]
+      }
+    }
+  }
+}

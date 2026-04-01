@@ -1,0 +1,118 @@
+{
+  "hero_input": {
+    "placeholder": "描述您想要生成的视频，越详细越好...",
+    "generate_button": "立即生成",
+    "credits_text": "消耗 1 积分",
+    "quick_prompts": ["赛博朋克风格的霓虹都市夜景", "奇幻风格的巨龙肖像", "极简主义风格的产品摄影", "雄鹰在日出时的山脉上空翱翔"],
+    "magic_title": "选择 AI 模型，开启您的无限创意",
+    "models": {
+      "hailuo": "海螺 (Hailuo)",
+      "kling": "可灵 (Kling)",
+      "wan": "万象 (Wan)",
+      "pixverse": "Pixverse",
+      "luma": "Luma",
+      "veo_3_1_fast": "Veo 3.1 Fast"
+    }
+  },
+  "upload_image": {
+    "title": "起始图片 (可选)",
+    "description": "上传一张图片作为视频的起始帧。支持格式：JPG, PNG",
+    "click_select": "点击选择",
+    "click_upload": "点击上传",
+    "drag_drop": "或将图片拖拽至此",
+    "drag_drop_multiple": "或将多张图片拖拽至此",
+    "max_reached": "最多允许上传 {max} 张图片。",
+    "invalid_format": "请仅选择 JPG 或 PNG 格式的图片文件",
+    "invalid_format_single": "请选择 JPG 或 PNG 格式的图片文件"
+  },
+  "model_params": {
+    "title": "生成参数设置",
+    "enable": "开启 {title}",
+    "disable": "关闭 {title}",
+    "add_tag": "添加 {title}",
+    "enter": "输入 {title}",
+    "default": "默认",
+    "set": "已设置 {title}",
+    "no": "无 {title}",
+    "schema": {
+      "prompt": { "title": "提示词", "description": "用于生成视频的文本描述" },
+      "duration": { "title": "视频时长", "description": "期望生成的视频时长（秒）" },
+      "resolution": { "title": "分辨率", "description": "视频的输出分辨率" },
+      "aspect_ratio": { "title": "宽高比", "description": "视频的画面纵横比" },
+      "prompt_optimizer": { "title": "提示词优化", "description": "智能优化您的提示词以提升生成效果" },
+      "first_frame_image": { "title": "起始帧", "description": "用作视频第一帧的图片" },
+      "start_image": { "title": "起始图", "description": "视频生成的起始参考图片" },
+      "negative_prompt": { "title": "反向提示词", "description": "不希望在视频中出现的内容描述" },
+      "reference_images": { "title": "参考图", "description": "用于引导视频生成的参考图片" },
+      "cfg_scale": { "title": "文本引导强度", "description": "提示词对生成结果的影响权重" },
+      "seed": { "title": "随机种子", "description": "固定种子可获得确定的生成结果" },
+      "fast_mode": { "title": "快速模式", "description": "牺牲部分质量以大幅度提升生成速度" },
+      "sample_guide_scale": { "title": "采样引导", "description": "采样过程中的引导比例参数" },
+      "sample_steps": { "title": "迭代步数", "description": "生成过程中的推理迭代次数" },
+      "sample_shift": { "title": "采样偏移", "description": "视频生成的流偏移(Flow Shift)参数" },
+      "lora_weights": { "title": "LoRA 权重", "description": "自定义 LoRA 权重的下载链接" },
+      "lora_scale": { "title": "LoRA 强度", "description": "LoRA 权重对结果的影响强度" },
+      "quality": { "title": "画质等级", "description": "视频的画质输出等级" },
+      "motion_mode": { "title": "动态幅度", "description": "视频中物体运动的幅度大小" },
+      "style": { "title": "艺术风格", "description": "视频呈现的艺术风格" },
+      "effect": { "title": "特效选择", "description": "为视频添加特殊的后期效果" },
+      "sound_effect_switch": { "title": "智能音效", "description": "为生成的视频自动添加背景音效" },
+      "sound_effect_content": { "title": "音效描述", "description": "描述您想要的音效内容" },
+      "last_frame_image": { "title": "结束帧", "description": "用作视频最后一帧的图片" },
+      "end_image": { "title": "结束图", "description": "视频生成的结束参考图片" },
+      "loop": { "title": "循环视频", "description": "生成首尾无缝衔接的循环视频" },
+      "concepts": { "title": "运镜控制", "description": "指定摄像机的移动路径和拍摄动作" }
+    }
+  },
+  "credits": {
+    "balance": "积分余额",
+    "required": "本次消耗",
+    "remaining": "消耗后余额",
+    "insufficient": "积分不足",
+    "need_more": "您还需要 {count} 积分才能生成此视频。",
+    "loading": "正在获取积分信息..."
+  },
+  "text_to_video": {
+    "title": "AI 文本转视频",
+    "description": "用最前沿的 AI 技术将您的奇思妙想转化为精彩视频",
+    "form": {
+      "prompt_label": "提示词 (Prompt)",
+      "prompt_placeholder": "描述您想要生成的视频，细节越丰富效果越好...",
+      "duration_label": "视频时长",
+      "resolution_label": "画面分辨率",
+      "batch_size_label": "生成数量",
+      "parameters_label": "高级参数设置",
+      "generate_button": "开始生成视频",
+      "generating_button": "视频生成中...",
+      "credits_cost": "1 积分"
+    },
+    "preview": {
+      "demo_video": "演示范例",
+      "generated_video": "生成结果",
+      "generating_message": "正在为您生成精彩视频...",
+      "generating_subtitle": "这通常需要几分钟，请耐心等待",
+      "failed_message": "生成失败",
+      "failed_subtitle": "请尝试调整提示词或参数后重试",
+      "empty_message": "生成的视频将在此处显示",
+      "download": "点击下载",
+      "share": "一键分享"
+    },
+    "gallery": {
+      "title": "我的视频作品",
+      "more": "查看更多",
+      "show_less": "收起",
+      "empty_title": "暂无作品",
+      "empty_subtitle": "开始您的第一次创作，作品将出现在这里",
+      "status": {
+        "generating": "创作中",
+        "completed": "已完成",
+        "failed": "失败"
+      },
+      "actions": {
+        "download": "下载",
+        "share": "分享",
+        "delete": "删除"
+      }
+    }
+  }
+}

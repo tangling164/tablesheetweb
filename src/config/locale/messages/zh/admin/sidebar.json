@@ -1,0 +1,154 @@
+{
+  "header": {
+    "brand": {
+      "title": "JoyFlix AI 管理系统",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "JoyFlix AI"
+      },
+      "url": "/admin"
+    },
+    "show_trigger": false
+  },
+  "main_navs": [
+    {
+      "title": "系统管理",
+      "items": [
+        {
+          "title": "数据仪表盘",
+          "url": "/admin/dashboard",
+          "icon": "LayoutDashboard"
+        },
+        {
+          "title": "用户与访问权限",
+          "icon": "User",
+          "is_expand": true,
+          "children": [
+            {
+              "title": "用户管理",
+              "url": "/admin/users",
+              "icon": "User"
+            },
+            {
+              "title": "角色定义",
+              "url": "/admin/roles",
+              "icon": "Users"
+            },
+            {
+              "title": "权限分配",
+              "url": "/admin/permissions",
+              "icon": "ShieldCheck"
+            }
+          ]
+        },
+        {
+          "title": "内容运营",
+          "icon": "FileText",
+          "children": [
+            {
+              "title": "栏目分类",
+              "icon": "Folder",
+              "url": "/admin/categories"
+            },
+            {
+              "title": "文章管理",
+              "icon": "FileText",
+              "url": "/admin/posts"
+            },
+            {
+              "title": "用户反馈",
+              "icon": "MessageSquare",
+              "url": "/admin/feedbacks"
+            }
+          ]
+        },
+        {
+          "title": "财务与积分",
+          "icon": "DollarSign",
+          "children": [
+            {
+              "title": "支付流水",
+              "url": "/admin/payments",
+              "icon": "DollarSign"
+            },
+            {
+              "title": "订阅管理",
+              "url": "/admin/subscriptions",
+              "icon": "CreditCard"
+            },
+            {
+              "title": "积分记录",
+              "url": "/admin/credits",
+              "icon": "Coins"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "业务功能",
+      "items": [
+        {
+          "title": "AI 生成任务",
+          "url": "/admin/ai-tasks",
+          "icon": "Brain"
+        },
+        {
+          "title": "AI 对话记录",
+          "url": "/admin/chats",
+          "icon": "MessageCircle"
+        }
+      ]
+    }
+  ],
+  "bottom_nav": {
+    "items": [
+      {
+        "title": "配置中心",
+        "url": "/admin/settings/general",
+        "icon": "Settings"
+      },
+      {
+        "title": "API 密钥管理",
+        "url": "/admin/apikeys",
+        "icon": "Key"
+      }
+    ]
+  },
+  "user": {
+    "nav": {
+      "items": [
+        {
+          "title": "个人中心",
+          "url": "/settings/profile",
+          "icon": "User",
+          "target": "_blank"
+        }
+      ]
+    },
+    "show_email": false,
+    "show_signout": true,
+    "signout_callback": "/"
+  },
+  "footer": {
+    "nav": {
+      "items": [
+        {
+          "title": "产品首页",
+          "url": "/",
+          "icon": "Home",
+          "target": "_blank"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com/wujieli0207",
+          "icon": "Github",
+          "target": "_blank"
+        }
+      ]
+    },
+    "show_theme": true,
+    "show_locale": false
+  },
+  "variant": "sidebar"
+}
